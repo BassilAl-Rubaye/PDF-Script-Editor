@@ -1,0 +1,17 @@
+# Maven
+target/
+
+# Java
+*.class
+
+# Eclipse
+.metadata/
+.settings/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Betriebssystem
+.DS_Store
+Thumbs.db
